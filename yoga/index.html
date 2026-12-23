@@ -35,12 +35,14 @@ document.addEventListener('DOMContentLoaded', t_setvisRecs);
 }
 })();</script><meta name="robots" content="noindex">
 <style id="mobile-fix-2026-12-23">
-/* Мобильная версия первого экрана: фото не наезжает на заголовок */
+/* Мобильная и планшетная версия первого экрана */
 @media screen and (max-width: 640px) {
   #rec471023143 .t-cover,
   #rec471023143 .t-cover__carrier,
   #rec471023143 .t-cover__filter,
-  #rec471023143 .t-cover__wrapper { height: max(100vh, 760px) !important; }
+  #rec471023143 .t-cover__wrapper { height: clamp(600px, 74vh, 670px) !important; }
+  #rec471023143 .t-valign_middle { vertical-align: top !important; }
+  #rec471023143 .t181 { padding-top: 92px !important; }
   #rec471023143 .t-cover__carrier {
     background-image: url("https://static.tildacdn.com/tild6237-6661-4737-b838-386532356234/Group_8.png") !important;
     background-size: contain !important;
@@ -53,6 +55,20 @@ document.addEventListener('DOMContentLoaded', t_setvisRecs);
 }
 @media screen and (max-width: 360px) {
   #rec471023143 .t181__title { font-size: 34px !important; }
+}
+@media screen and (min-width: 641px) and (max-width: 1024px) and (orientation: portrait) {
+  #rec471023143 .t-cover__carrier {
+    background-image: url("https://static.tildacdn.com/tild6237-6661-4737-b838-386532356234/Group_8.png") !important;
+    background-size: 90% auto !important;
+    background-position: left bottom !important;
+    background-repeat: no-repeat !important;
+    background-color: #ffffff !important;
+  }
+  #rec471023143 .t-container { width: 100% !important; max-width: 100% !important; margin: 0 !important; padding: 0 !important; }
+  #rec471023143 .t-col { width: 100% !important; max-width: none !important; margin: 0 !important; padding: 0 !important; float: none !important; }
+  #rec471023143 .t181 { padding-left: 5vw !important; }
+  #rec471023143 .t181__title { font-size: clamp(44px, 6vw, 58px) !important; line-height: 1.12 !important; }
+  #rec471023143 .t181__descr { font-size: clamp(20px, 2.4vw, 24px) !important; line-height: 1.35 !important; }
 }
 </style>
 </head><body class="t-body" style="margin:0;"><!--allrecords--><div id="allrecords" class="t-records" data-hook="blocks-collection-content-node" data-tilda-project-id="5697427" data-tilda-page-id="29130693" data-tilda-page-alias="yoga" data-tilda-formskey="7daf9196ea0f522381c0041d25697427" data-tilda-lazy="yes" ><div id="rec471603461" class="r t-rec" style=" " data-record-type="270" ><div class="t270"></div><script>t_onReady(function () {
